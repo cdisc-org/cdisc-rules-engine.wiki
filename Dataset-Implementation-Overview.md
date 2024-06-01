@@ -18,6 +18,7 @@ Methods that return full datasets will now use the [cached_dataset](https://gith
 
 ### Adding a new Dataset Implementation
 
-TBD
-
+1. Create an implementation of [Dataset Interface](https://github.com/cdisc-org/cdisc-rules-engine/blob/main/cdisc_rules_engine/models/dataset/dataset_interface.py#L5)
+1. Update [get_dataset_implementation](https://github.com/cdisc-org/cdisc-rules-engine/blob/751773f6d62b8a182a6dd8be6876c3dbf3e37f38/cdisc_rules_engine/services/data_services/data_service_factory.py#L84) to return the new implementation under the correct conditions.
+1. Be sure to update the unit tests (especially the check operator unit tests) to include tests for the new dataset implementation
 
